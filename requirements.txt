@@ -6,5 +6,3 @@ xgboost
 joblib
 matplotlib
 seaborn
-collection
-joblib
